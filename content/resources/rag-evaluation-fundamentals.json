@@ -1,0 +1,25 @@
+{
+  "slug": "rag-evaluation-fundamentals",
+  "title": "Evaluating RAG Systems: Retrieval, Faithfulness, and Relevance",
+  "excerpt": "A structured way to test retrieval-augmented generation by separating what was retrieved from what was generated.",
+  "type": "concept",
+  "category": "ai-llm",
+  "tags": ["llm", "rag", "evaluation", "ai-quality"],
+  "difficulty": "Intermediate",
+  "readingTime": 10,
+  "author": { "name": "A Square Quality Labs", "role": "AI Quality Practice" },
+  "publishedAt": "2026-12-02",
+  "status": "published",
+  "seo": { "title": "RAG Evaluation Fundamentals | A Square Quality Labs", "description": "How to evaluate retrieval-augmented generation: retrieval relevance, faithfulness, and answer quality." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["RAG evaluation measures two linked stages: whether the system retrieves the right source passages, and whether the generated answer stays faithful to them."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["A fluent answer can still be wrong. If retrieval misses the relevant clause, or the model ignores it, users receive confident but unsupported responses."] },
+    { "id": "problem", "title": "What problem does it solve?", "body": ["It turns subjective 'looks good' reviews into repeatable measurements that can gate changes to prompts, chunking, embeddings, or model versions."] },
+    { "id": "how", "title": "How does it work?", "list": ["Build a golden dataset of questions with reviewed reference answers and source passages.", "Measure retrieval: are the expected passages in the top results?", "Measure faithfulness: is every claim in the answer supported by retrieved context?", "Measure answer relevance and completeness against the reference.", "Track results per release and investigate regressions."] },
+    { "id": "example", "title": "Practical engineering example", "body": ["An insurance assistant is asked: 'Is flood damage covered under my home policy?' The evaluation checks that the flood exclusion clause is retrieved, that the answer cites it, and that the assistant does not invent an add-on cover the policy does not mention."], "code": { "lang": "python", "content": "case = {\n  'question': 'Is flood damage covered under my home policy?',\n  'expected_sources': ['policy_home_v3#exclusions-4.2'],\n  'must_not_claim': ['flood cover is included by default']\n}\nresult = run_assistant(case['question'])\nassert recall_at_k(result.sources, case['expected_sources'], k=5) == 1.0\nassert faithfulness(result.answer, result.context) >= threshold" } },
+    { "id": "business", "title": "Business application", "body": ["Product owners get a clear signal before release, and risk teams get evidence of how the assistant behaves on sensitive topics."] },
+    { "id": "misconceptions", "title": "Common misconceptions", "list": ["A single accuracy score is not enough; retrieval and generation fail differently.", "LLM-as-judge metrics need periodic human calibration.", "A small, well-reviewed dataset is more useful than a large unreviewed one."] },
+    { "id": "further", "title": "Further learning", "body": ["Explore prompt regression testing and the agentic extension of these ideas in tool-calling validation."] }
+  ],
+  "related": ["validating-agent-tool-calls", "ai-quality-roadmap"]
+}

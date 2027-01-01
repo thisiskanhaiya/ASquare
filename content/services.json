@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "framework-modernization",
+    "index": "01",
+    "title": "Legacy Automation Modernization",
+    "navLabel": "Legacy Migration",
+    "lede": "Modernize outdated automation frameworks, reduce maintenance overhead, and improve test execution reliability.",
+    "challenge": "Suites built years ago on older tooling become slow, flaky, and expensive to maintain. Teams stop trusting results and fall back to manual checks before releases.",
+    "approach": [
+      "Assess the current framework, flakiness sources, and coverage value",
+      "Define a target architecture and an incremental migration path",
+      "Migrate high-value suites first while the old suite keeps running",
+      "Stabilize with better waits, test data isolation, and parallel execution"
+    ],
+    "value": "A smaller, faster, more trustworthy suite that teams can extend without a specialist.",
+    "engagement": "Project-Based Engineering"
+  },
+  {
+    "slug": "self-healing",
+    "title": "Self-Healing Test Suites",
+    "navLabel": "Self-Healing Test Suites",
+    "lede": "Automation that recovers from UI changes and separates real defects from noise.",
+    "challenge": "Every UI change breaks dozens of tests. Engineers spend each sprint repairing locators instead of adding coverage, and teams start ignoring red builds.",
+    "approach": [
+      "Identify the main sources of breakage and flakiness",
+      "Introduce resilient, semantic locator strategies",
+      "Add healing logic with fallbacks and clear audit reporting",
+      "Detect and quarantine flaky tests automatically"
+    ],
+    "value": "Lower maintenance effort and a regression signal teams can trust.",
+    "engagement": "Project-Based Engineering",
+    "index": "02"
+  },
+  {
+    "slug": "automation-at-scale",
+    "title": "Automation Delivered at Scale",
+    "navLabel": "Automation at Scale",
+    "lede": "Bulk conversion of large regression packs into maintainable automation for business applications.",
+    "challenge": "Large manual regression packs slow every release, but automating hundreds of flows with a small in-house team takes too long.",
+    "approach": [
+      "Prioritise flows by business risk and frequency",
+      "Set shared conventions and reusable components up front",
+      "Deliver in parallel streams with review checkpoints",
+      "Integrate each batch into CI as it is completed"
+    ],
+    "value": "Broad automated coverage delivered faster, built to one consistent standard.",
+    "engagement": "Project-Based Engineering",
+    "index": "03"
+  },
+  {
+    "slug": "framework-development",
+    "index": "04",
+    "title": "New Automation Framework Development",
+    "navLabel": "Framework Development",
+    "lede": "Design and implement maintainable automation architectures for new or existing applications.",
+    "challenge": "New products often start with ad-hoc scripts that do not scale. Without an intentional architecture, every new test adds more maintenance cost than value.",
+    "approach": [
+      "Understand the application, team skills, and delivery pipeline",
+      "Select tools and patterns that fit, not the most fashionable ones",
+      "Build reusable layers for UI, API, data, and reporting",
+      "Document conventions and hand over with working examples"
+    ],
+    "value": "A framework your own engineers can own, with clear conventions for adding coverage.",
+    "engagement": "Project-Based Engineering"
+  },
+  {
+    "slug": "dedicated-engineering",
+    "index": "05",
+    "title": "Dedicated Engineering Resources",
+    "navLabel": "Dedicated QA Engineering",
+    "lede": "Specialized engineers who work inside your delivery teams and follow your processes.",
+    "challenge": "Hiring niche skills such as API automation, data quality, or AI evaluation takes time, and delivery timelines do not wait.",
+    "approach": [
+      "Understand the role, stack, and team rituals",
+      "Match engineers to the skill profile",
+      "Onboard into your tools, backlog, and standards",
+      "Review fit and contribution regularly with your leads"
+    ],
+    "value": "Added engineering capacity with the specific skills a programme needs, without a long hiring cycle.",
+    "engagement": "Dedicated Engineering Resources",
+    "roles": [
+      "Automation Engineers",
+      "API Test Engineers",
+      "Data Quality Engineers",
+      "AI Quality Engineers",
+      "Test Architects"
+    ]
+  },
+  {
+    "slug": "continuous-quality",
+    "index": "06",
+    "title": "Continuous Quality Engineering",
+    "navLabel": "Continuous Quality",
+    "lede": "Embedded quality engineering that supports ongoing delivery across releases.",
+    "challenge": "Quality work often spikes before releases and disappears in between, leaving automation stale and regression risk growing.",
+    "approach": [
+      "Embed with product squads across the release cycle",
+      "Keep automation current as features evolve",
+      "Track quality signals that matter to the business",
+      "Continuously improve pipelines and test data"
+    ],
+    "value": "Steady quality coverage that grows with the product rather than lagging behind it.",
+    "engagement": "Continuous Quality Engineering"
+  },
+  {
+    "slug": "consulting",
+    "index": "07",
+    "title": "Technology Consulting",
+    "navLabel": "Engineering Consulting",
+    "lede": "Independent guidance on automation strategy, quality architecture, tools, and emerging technology adoption.",
+    "challenge": "Decisions about tools, AI adoption, or test strategy are hard to reverse, and vendor material rarely gives a neutral view.",
+    "approach": [
+      "Clarify business goals and constraints",
+      "Review current architecture, practices, and skills",
+      "Evaluate options with small, evidence-based pilots",
+      "Deliver a practical roadmap with clear priorities"
+    ],
+    "value": "Decisions grounded in your context, with a roadmap teams can execute.",
+    "engagement": "Technology Advisory"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "slug": "etl-data-reconciliation",
+  "title": "Data Reconciliation for ETL and Migrations",
+  "excerpt": "Row counts are not enough. A layered approach to reconciling data at record, aggregate, and business-rule level.",
+  "type": "concept",
+  "category": "data-quality",
+  "tags": ["data-quality", "etl", "sql", "migration", "bfsi"],
+  "difficulty": "Intermediate",
+  "readingTime": 9,
+  "author": { "name": "A Square Quality Labs", "role": "Data Quality Practice" },
+  "publishedAt": "2026-10-21",
+  "status": "published",
+  "seo": { "title": "ETL Data Reconciliation | A Square Quality Labs", "description": "Layered reconciliation techniques for ETL pipelines and data migrations, with a banking example." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["Reconciliation compares data in a source and a target to confirm that nothing was lost, duplicated, or transformed incorrectly."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["Data defects are silent. A pipeline can succeed technically while producing wrong balances, wrong premiums, or wrong regulatory reports."] },
+    { "id": "problem", "title": "What problem does it solve?", "body": ["It provides evidence that migrated or transformed data can be trusted for operations and decision-making."] },
+    { "id": "how", "title": "How does it work?", "list": ["Completeness: counts and keys match between source and target.", "Accuracy: field-level comparison on sampled or full records.", "Aggregates: totals by branch, product, or date agree.", "Business rules: derived values such as accrued interest are recalculated and compared."] },
+    { "id": "example", "title": "Practical engineering example", "body": ["During a core banking migration, total balances per branch and product are compared between legacy and target systems."], "code": { "lang": "sql", "content": "SELECT s.branch_code, s.product_code,\n       SUM(s.balance) AS source_total,\n       SUM(t.balance) AS target_total\nFROM legacy.accounts s\nJOIN target.accounts t ON t.account_no = s.account_no\nGROUP BY s.branch_code, s.product_code\nHAVING SUM(s.balance) <> SUM(t.balance);" } },
+    { "id": "business", "title": "Business application", "body": ["Migration sign-off is based on evidence, and finance and risk teams can trace discrepancies to specific records."] },
+    { "id": "misconceptions", "title": "Common misconceptions", "list": ["Matching row counts do not prove correct values.", "Sampling alone may miss rare but critical defects.", "Reconciliation is not a one-time task; run it on every load."] },
+    { "id": "further", "title": "Further learning", "body": ["Explore automated data contracts with dbt tests and Great Expectations."] }
+  ],
+  "related": ["payment-workflow-testing", "legacy-selenium-modernization-scenario"]
+}

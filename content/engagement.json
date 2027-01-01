@@ -1,0 +1,7 @@
+[
+  { "index": "01", "title": "Project-Based Engineering", "summary": "Defined scope, deliverables, and timelines.", "bestFor": "Framework builds, migrations, and clearly bounded initiatives.", "flow": ["Discovery", "Scope & plan", "Build", "Handover"] },
+  { "index": "02", "title": "Dedicated Engineering Resources", "summary": "Specialized engineers aligned with client delivery teams.", "bestFor": "Programmes that need niche skills quickly.", "flow": ["Role profile", "Engineer match", "Onboarding", "Ongoing review"] },
+  { "index": "03", "title": "Continuous Quality Engineering", "summary": "Ongoing engineering support across releases.", "bestFor": "Products with frequent, continuous delivery.", "flow": ["Embed", "Automate", "Measure", "Improve"] },
+  { "index": "04", "title": "Corporate Training Partnership", "summary": "Structured engineering training for enterprise teams.", "bestFor": "Organizations building internal capability.", "flow": ["Skills assessment", "Program design", "Delivery", "Follow-through"] },
+  { "index": "05", "title": "Technology Advisory", "summary": "Consulting for architecture, automation strategy, and technology adoption.", "bestFor": "Leaders evaluating tools, AI adoption, or quality strategy.", "flow": ["Goals", "Assessment", "Pilot", "Roadmap"] }
+]

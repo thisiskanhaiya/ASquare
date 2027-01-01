@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "quality-engineering",
+    "index": "01",
+    "title": "Software Quality Engineering",
+    "navLabel": "Quality Engineering",
+    "layer": "Application layer",
+    "summary": "Automation and validation that treat quality as an engineering system, not a phase at the end of a sprint.",
+    "business": "Release cycles stay predictable when regression is automated, reliable, and wired into delivery pipelines. We focus on the suites teams actually trust, instead of test counts that look good on a dashboard.",
+    "capabilities": ["UI Automation", "Functional Testing", "Regression Engineering", "End-to-End Validation", "Test Architecture", "CI/CD Quality Integration"],
+    "technologies": ["Playwright", "Selenium", "Java", "TypeScript", "Python"],
+    "example": "A retail lending portal ships weekly. Critical journeys (application, document upload, offer acceptance) run as tagged end-to-end suites on every merge, while broader regression runs nightly in parallel containers."
+  },
+  {
+    "slug": "api-automation",
+    "index": "02",
+    "title": "API & Microservices Quality",
+    "navLabel": "API & Automation",
+    "layer": "Service layer",
+    "summary": "Validation at the contract and service level, where most modern defects originate and where tests run fastest.",
+    "business": "Distributed systems fail at their boundaries. Contract and integration testing catch breaking changes before they reach shared environments, which reduces coordination overhead between teams.",
+    "capabilities": ["REST API Automation", "Contract Testing", "Integration Testing", "Service Virtualization", "API Regression", "Distributed System Validation"],
+    "technologies": ["REST Assured", "Postman", "Pact", "ReadyAPI"],
+    "example": "A payments team changes a field in the transfer-initiation response. Consumer-driven contracts flag the mobile app and the notification service as affected before the change is merged."
+  },
+  {
+    "slug": "data-quality",
+    "index": "03",
+    "title": "Data Quality Engineering",
+    "navLabel": "Data Quality Engineering",
+    "layer": "Data layer",
+    "summary": "Verification for the pipelines, migrations, and warehouses that reporting, analytics, and AI depend on.",
+    "business": "Incorrect data rarely throws an error. It quietly produces wrong reports and wrong decisions. Automated reconciliation and pipeline checks make data defects visible early.",
+    "capabilities": ["ETL Testing", "Data Reconciliation", "Data Migration Validation", "SQL-Based Testing", "Data Pipeline Quality", "Warehouse Validation"],
+    "technologies": ["SQL", "Python", "PySpark", "dbt", "Great Expectations"],
+    "example": "During a core banking migration, account balances, interest accruals, and standing instructions are reconciled between source and target at row, aggregate, and business-rule level."
+  },
+  {
+    "slug": "ai-llm-quality",
+    "index": "04",
+    "title": "AI & LLM Quality Engineering",
+    "navLabel": "AI & LLM Quality",
+    "layer": "Model layer",
+    "summary": "Structured evaluation for systems whose outputs are probabilistic, context-dependent, and hard to assert with a single expected value.",
+    "business": "LLM features can regress silently when a prompt, model version, or knowledge source changes. Evaluation suites give product teams a repeatable way to decide whether a change is safe to ship.",
+    "capabilities": ["LLM Evaluation", "Prompt Regression", "RAG Validation", "Hallucination Detection", "Retrieval Relevance Testing", "AI Output Quality", "Safety and Reliability Evaluation"],
+    "technologies": ["Python", "RAG Evaluation Frameworks", "LLM Evaluation Tooling"],
+    "example": "An insurance policy assistant answers coverage questions from policy documents. A curated question set measures retrieval relevance, answer faithfulness to source clauses, and refusal behaviour for out-of-scope requests."
+  },
+  {
+    "slug": "agentic-ai",
+    "index": "05",
+    "title": "Agentic AI Quality Engineering",
+    "navLabel": "Agentic AI Validation",
+    "layer": "Orchestration layer",
+    "summary": "An emerging discipline: validating AI systems that plan, call tools, and take multi-step actions on behalf of users.",
+    "business": "When software can act, not just answer, the question shifts from 'is the response correct?' to 'did the system take the right actions, in the right order, within the right limits?' Agentic quality engineering tests those decisions, the tools they trigger, and the business rules they must respect.",
+    "capabilities": ["AI Agent Workflow Validation", "Tool Calling Verification", "Multi-Agent Interaction Testing", "Agent Orchestration Testing", "Memory and Context Validation", "Business Rule Validation", "Agent Reliability Evaluation"],
+    "technologies": ["Python", "Agent tracing & observability", "Sandboxed tool environments"],
+    "example": "A service agent can look up a customer, raise a card-block request, and schedule a callback. Tests verify it blocks the right card, never exceeds its authority, asks for confirmation when required, and behaves consistently across repeated runs."
+  },
+  {
+    "slug": "bfsi",
+    "index": "06",
+    "title": "BFSI Quality Engineering",
+    "navLabel": "BFSI Quality Solutions",
+    "layer": "Business domain",
+    "summary": "Quality engineering shaped around the workflows, controls, and data integrity requirements of banking and insurance.",
+    "business": "In financial services, a defect can mean a failed payment, an incorrect premium, or a compliance gap. Domain-aware test design prioritises the workflows where business and regulatory risk concentrate.",
+    "capabilities": ["Core Banking Systems", "Digital Banking Platforms", "Payment Workflows", "Insurance Policy Systems", "Claims Processing", "Financial Data Reconciliation", "Regulatory Workflow Validation", "Customer Onboarding", "Business Rule Testing"],
+    "technologies": ["Domain test modelling", "API & data automation", "Rule-based test design"],
+    "example": "A motor insurance claim moves from first notice of loss to surveyor assignment, approval limits, and settlement. Tests cover each state transition, the approval matrix, and reconciliation of the settled amount with the finance ledger."
+  }
+]

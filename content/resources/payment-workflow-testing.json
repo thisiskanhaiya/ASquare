@@ -1,0 +1,25 @@
+{
+  "slug": "payment-workflow-testing",
+  "title": "Testing Payment Workflows: States, Retries, and Reconciliation",
+  "excerpt": "How banking payment flows fail in practice, and a test design approach built around transaction states and idempotency.",
+  "type": "concept",
+  "category": "bfsi",
+  "tags": ["bfsi", "payments", "banking", "idempotency"],
+  "difficulty": "Intermediate",
+  "readingTime": 9,
+  "author": { "name": "A Square Quality Labs", "role": "BFSI Practice" },
+  "publishedAt": "2026-11-18",
+  "status": "published",
+  "seo": { "title": "Payment Workflow Testing | A Square Quality Labs", "description": "A state-based approach to testing banking payment workflows, including retries and reconciliation." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["Payment workflow testing validates every state a transaction can move through, from initiation and authorization to settlement, failure, and reversal."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["Customers and regulators notice payment defects immediately. Duplicate debits, stuck transactions, and missing reversals damage trust."] },
+    { "id": "problem", "title": "What problem does it solve?", "body": ["It shifts testing from happy-path screens to the transitions and timeouts where real failures occur."] },
+    { "id": "how", "title": "How does it work?", "list": ["Model the transaction state machine: INITIATED, AUTHORIZED, PENDING, SETTLED, FAILED, REVERSED.", "Test every valid and invalid transition.", "Simulate timeouts from downstream rails and verify retries are idempotent.", "Reconcile the ledger with settlement files at end of day."] },
+    { "id": "example", "title": "Practical engineering example", "body": ["A customer submits a fund transfer and the network times out. The app retries with the same idempotency key. The test confirms exactly one debit, one ledger entry, and a final SETTLED state visible in both the app and the statement."] },
+    { "id": "business", "title": "Business application", "body": ["Lower operational exceptions, fewer customer complaints, and clearer audit trails."] },
+    { "id": "misconceptions", "title": "Common misconceptions", "list": ["A successful API response does not mean the payment settled.", "Maker-checker approvals need negative testing, not only approval paths."] },
+    { "id": "further", "title": "Further learning", "body": ["Pair this with contract testing for payment APIs and data reconciliation for ledgers."] }
+  ],
+  "related": ["contract-testing-explained", "etl-data-reconciliation"]
+}

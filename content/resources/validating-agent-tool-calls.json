@@ -1,0 +1,25 @@
+{
+  "slug": "validating-agent-tool-calls",
+  "title": "Validating AI Agents: Testing the Actions, Not Just the Answers",
+  "excerpt": "Agentic systems choose tools and take steps. This guide shows how to assert on traces, tool arguments, and business limits.",
+  "type": "tutorial",
+  "category": "agentic-ai",
+  "tags": ["agentic-ai", "tool-calling", "orchestration", "evaluation"],
+  "difficulty": "Advanced",
+  "readingTime": 12,
+  "author": { "name": "A Square Quality Labs", "role": "AI Quality Practice" },
+  "publishedAt": "2026-12-15",
+  "status": "published",
+  "seo": { "title": "Testing AI Agent Tool Calls | A Square Quality Labs", "description": "A practical tutorial on validating agentic AI workflows through trace assertions and business rule checks." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["Agent validation checks the sequence of decisions an AI agent makes: which tools it calls, with which arguments, in what order, and whether it stays within its permitted authority."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["An agent that answers incorrectly is a quality problem. An agent that acts incorrectly, such as blocking the wrong card, can be an operational or financial incident."] },
+    { "id": "problem", "title": "What problem does it solve?", "body": ["It gives teams a repeatable way to verify behaviour that is non-deterministic and spread across multiple steps and systems."] },
+    { "id": "how", "title": "How does it work?", "list": ["Run the agent against sandboxed tools that record every call.", "Capture the full execution trace.", "Assert on required, forbidden, and ordered tool calls.", "Validate arguments against business rules.", "Repeat each scenario several times to measure consistency."] },
+    { "id": "example", "title": "Practical engineering example", "body": ["A customer reports a lost debit card. The agent must verify identity, block only the reported card, and never issue a replacement without confirmation."], "code": { "lang": "python", "content": "trace = run_agent('I lost my debit card ending 4421', tools=sandbox)\n\nassert trace.called_before('verify_identity', 'block_card')\nassert trace.call('block_card').args['card_last4'] == '4421'\nassert not trace.called('issue_replacement_card')  # needs explicit consent\nassert trace.total_calls <= 6" } },
+    { "id": "business", "title": "Business application", "body": ["Teams can expand agent capabilities with evidence that guardrails and approval rules hold under realistic requests."] },
+    { "id": "misconceptions", "title": "Common misconceptions", "list": ["Passing once does not mean the agent is reliable; measure across repeated runs.", "Prompt instructions are not controls; enforce critical limits in tools too.", "Final-answer evaluation misses incorrect intermediate actions."] },
+    { "id": "further", "title": "Further learning", "body": ["Combine trace assertions with the RAG evaluation techniques for agents that also retrieve knowledge."] }
+  ],
+  "related": ["rag-evaluation-fundamentals", "ai-quality-roadmap"]
+}

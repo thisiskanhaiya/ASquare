@@ -1,0 +1,12 @@
+[
+  { "slug": "fundamentals", "index": "01", "title": "Engineering Fundamentals" },
+  { "slug": "modern-testing", "index": "02", "title": "Modern Testing Concepts" },
+  { "slug": "automation-architecture", "index": "03", "title": "Automation Architecture" },
+  { "slug": "ai-llm", "index": "04", "title": "AI & LLM Engineering" },
+  { "slug": "agentic-ai", "index": "05", "title": "Agentic AI & Orchestration" },
+  { "slug": "data-quality", "index": "06", "title": "Data Engineering & Quality" },
+  { "slug": "bfsi", "index": "07", "title": "BFSI Technology Insights" },
+  { "slug": "case-studies", "index": "08", "title": "Case Studies" },
+  { "slug": "roadmaps", "index": "09", "title": "Engineering Roadmaps" },
+  { "slug": "emerging", "index": "10", "title": "Emerging Technology" }
+]

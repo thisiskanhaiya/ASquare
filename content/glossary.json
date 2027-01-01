@@ -1,0 +1,20 @@
+[
+  { "term": "Regression Testing", "definition": "Re-running tests after a change to confirm existing behaviour still works." },
+  { "term": "Contract Testing", "definition": "Verifying that a service provider and its consumers agree on the shape and meaning of the messages they exchange." },
+  { "term": "Flaky Test", "definition": "A test that passes and fails on the same code without any change, usually due to timing, shared state, or environment issues." },
+  { "term": "Service Virtualization", "definition": "Simulating dependent services so a system can be tested when real dependencies are unavailable or costly." },
+  { "term": "Test Pyramid", "definition": "A model suggesting many fast unit tests, fewer service tests, and a small number of end-to-end UI tests." },
+  { "term": "Shift-Left Testing", "definition": "Moving quality activities earlier in the delivery lifecycle, closer to design and development." },
+  { "term": "Data Reconciliation", "definition": "Comparing data between a source and a target to confirm that records, totals, and business values match." },
+  { "term": "ETL", "definition": "Extract, Transform, Load: the process of moving data from source systems into a target store such as a warehouse." },
+  { "term": "RAG", "definition": "Retrieval-Augmented Generation: an LLM pattern that retrieves relevant documents and uses them as context for an answer." },
+  { "term": "Hallucination", "definition": "An LLM output that is fluent but not supported by its sources or by facts." },
+  { "term": "Faithfulness", "definition": "An evaluation measure of whether an answer is grounded in the retrieved context." },
+  { "term": "Golden Dataset", "definition": "A curated set of inputs with reviewed expected outputs, used as a stable baseline for evaluation." },
+  { "term": "AI Agent", "definition": "A system that uses a model to plan and take actions, often by calling tools or APIs, to complete a goal." },
+  { "term": "Tool Calling", "definition": "The mechanism by which a model requests execution of an external function with structured arguments." },
+  { "term": "Orchestration", "definition": "Coordinating multiple steps, services, or agents so they execute in the correct order with shared context." },
+  { "term": "Idempotency", "definition": "A property where repeating the same request produces the same result, critical for payment retries." },
+  { "term": "Maker-Checker", "definition": "A control in financial systems where one user creates a transaction and a different user approves it." },
+  { "term": "Straight-Through Processing", "definition": "Automated end-to-end processing of a transaction without manual intervention." }
+]

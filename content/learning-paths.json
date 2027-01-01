@@ -1,0 +1,4 @@
+[
+  { "slug": "automation-to-ai-quality", "title": "From Automation to AI Quality", "description": "Extend existing automation skills into LLM evaluation and agent validation.", "steps": ["ai-quality-roadmap", "rag-evaluation-fundamentals", "validating-agent-tool-calls"] },
+  { "slug": "bfsi-quality-foundations", "title": "BFSI Quality Foundations", "description": "Core techniques for payment, ledger, and service-level quality in financial systems.", "steps": ["payment-workflow-testing", "etl-data-reconciliation", "contract-testing-explained"] }
+]

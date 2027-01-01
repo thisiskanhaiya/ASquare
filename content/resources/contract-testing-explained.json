@@ -1,0 +1,25 @@
+{
+  "slug": "contract-testing-explained",
+  "title": "Contract Testing, Explained Through a Payments API",
+  "excerpt": "Why consumer-driven contracts catch breaking API changes earlier than end-to-end suites, and how to introduce them without a big-bang rollout.",
+  "type": "concept",
+  "category": "modern-testing",
+  "tags": ["api", "microservices", "pact", "contract-testing"],
+  "difficulty": "Intermediate",
+  "readingTime": 8,
+  "author": { "name": "A Square Quality Labs", "role": "Engineering Team" },
+  "publishedAt": "2026-11-04",
+  "status": "published",
+  "seo": { "title": "Contract Testing Explained | A Square Quality Labs", "description": "A practical explanation of consumer-driven contract testing with a payments API example." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["Contract testing verifies that two services agree on the messages they exchange. The consumer records what it expects from the provider; the provider proves it can meet those expectations. Neither side needs the other running at test time."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["In a microservices estate, most production incidents happen at service boundaries. End-to-end environments catch these late, are slow to run, and are shared by many teams. Contracts move that feedback into each service's own pipeline."] },
+    { "id": "problem", "title": "What problem does it solve?", "body": ["It removes the guesswork from API changes. A provider team can see exactly which consumers depend on a field before renaming or removing it."] },
+    { "id": "how", "title": "How does it work?", "list": ["The consumer writes a test against a mock provider and generates a contract file.", "The contract is published to a broker.", "The provider's pipeline replays the contract against the real provider.", "A deployment check confirms compatible versions before release."] },
+    { "id": "example", "title": "Practical engineering example", "body": ["A mobile banking app calls a transfer-status endpoint and relies on the status and referenceId fields."], "code": { "lang": "typescript", "content": "await provider\n  .given('transfer TX-1001 exists')\n  .uponReceiving('a transfer status request')\n  .withRequest({ method: 'GET', path: '/transfers/TX-1001' })\n  .willRespondWith({\n    status: 200,\n    body: { referenceId: like('TX-1001'), status: term({ generate: 'SETTLED', matcher: 'PENDING|SETTLED|FAILED' }) }\n  });" } },
+    { "id": "business", "title": "Business application", "body": ["Fewer cross-team release blockers, faster independent deployments, and fewer incidents caused by unannounced API changes."] },
+    { "id": "misconceptions", "title": "Common misconceptions", "list": ["Contract tests do not replace functional tests of the provider's business logic.", "They are not schema validation alone; they capture what each consumer actually uses.", "They do not require every team to adopt them on day one."] },
+    { "id": "further", "title": "Further learning", "body": ["Start with one high-change provider and its two most important consumers, then expand."] }
+  ],
+  "related": ["payment-workflow-testing", "legacy-selenium-modernization-scenario"]
+}

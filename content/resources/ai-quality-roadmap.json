@@ -1,0 +1,22 @@
+{
+  "slug": "ai-quality-roadmap",
+  "title": "Learning Roadmap: From Test Automation to AI Quality Engineering",
+  "excerpt": "A staged roadmap for automation engineers moving into LLM evaluation and agentic AI validation.",
+  "type": "tutorial",
+  "category": "roadmaps",
+  "tags": ["roadmap", "career", "llm", "agentic-ai"],
+  "difficulty": "Beginner",
+  "readingTime": 6,
+  "author": { "name": "A Square Quality Labs", "role": "Training & Enablement" },
+  "publishedAt": "2026-12-20",
+  "status": "published",
+  "seo": { "title": "AI Quality Engineering Learning Roadmap", "description": "A staged learning roadmap from test automation to AI and agentic quality engineering." },
+  "sections": [
+    { "id": "what", "title": "What is it?", "body": ["A sequence of skill stages that builds on existing automation experience rather than starting over."] },
+    { "id": "why", "title": "Why does it matter?", "body": ["AI features are entering mainstream products, and teams need engineers who can evaluate them with the same discipline applied to traditional software."] },
+    { "id": "how", "title": "How does it work?", "list": ["Stage 1: Python and API automation fundamentals", "Stage 2: Data handling and evaluation metrics", "Stage 3: LLM application anatomy and RAG evaluation", "Stage 4: Prompt regression and safety testing", "Stage 5: Agent traces, tool-call verification, and reliability"] },
+    { "id": "example", "title": "Practical engineering example", "body": ["Build a small evaluation harness for a document Q&A assistant, then extend it to verify tool calls in a simple agent."] },
+    { "id": "further", "title": "Further learning", "body": ["See the LLM Testing Fundamentals and Agentic AI Quality Engineering training programs."] }
+  ],
+  "related": ["rag-evaluation-fundamentals", "validating-agent-tool-calls"]
+}

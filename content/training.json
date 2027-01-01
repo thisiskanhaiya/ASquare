@@ -1,0 +1,125 @@
+{
+  "note": "Duration, format, pricing, and certification details are configured per engagement and are not listed here.",
+  "categories": [
+    {
+      "slug": "corporate",
+      "index": "01",
+      "title": "Corporate Technology Training",
+      "audience": "Organizations upgrading the skills of existing engineering teams.",
+      "programs": [
+        {
+          "slug": "playwright-typescript",
+          "title": "Playwright with TypeScript",
+          "level": "Intermediate",
+          "objectives": ["Build reliable browser automation with Playwright", "Structure tests with fixtures and page models", "Run suites in parallel within CI"],
+          "prerequisites": ["Basic JavaScript or TypeScript", "Understanding of web applications"],
+          "modules": ["TypeScript essentials for testers", "Locators, auto-waiting, and assertions", "Fixtures and test architecture", "API testing with Playwright", "Tracing, debugging, and reporting", "CI integration and parallelism"],
+          "exercises": ["Automate a multi-step onboarding journey", "Replace brittle selectors with resilient locators"],
+          "project": "Build a small, maintainable suite for a sample banking web app, integrated into a pipeline.",
+          "outcomes": ["Participants can design and extend a Playwright suite using team conventions"]
+        },
+        {
+          "slug": "advanced-api-automation",
+          "title": "Advanced API Automation",
+          "level": "Intermediate",
+          "objectives": ["Automate REST APIs with maintainable patterns", "Apply contract testing concepts", "Manage test data and environments"],
+          "prerequisites": ["Java or Python basics", "HTTP and JSON fundamentals"],
+          "modules": ["HTTP deep dive", "REST Assured / requests patterns", "Schema and contract validation", "Auth flows: OAuth2, tokens", "Service virtualization", "API suites in CI"],
+          "exercises": ["Validate a payments API across positive and negative paths", "Write a consumer contract"],
+          "project": "Create an API regression pack for a sample fund-transfer service.",
+          "outcomes": ["Participants can build API suites that catch breaking changes early"]
+        },
+        {
+          "slug": "framework-architecture",
+          "title": "Modern Test Framework Architecture",
+          "level": "Advanced",
+          "objectives": ["Design layered, reusable frameworks", "Balance UI, API, and data tests", "Make frameworks easy to adopt"],
+          "prerequisites": ["Hands-on automation experience"],
+          "modules": ["Architecture principles", "Layering and abstractions", "Configuration and environments", "Test data strategy", "Reporting and observability", "Governance and conventions"],
+          "exercises": ["Refactor a monolithic test suite into layers"],
+          "project": "Design a framework blueprint for a realistic multi-channel application.",
+          "outcomes": ["Participants can justify and document framework design decisions"]
+        },
+        {
+          "slug": "data-quality-engineering",
+          "title": "Data Quality Engineering",
+          "level": "Intermediate",
+          "objectives": ["Test ETL pipelines systematically", "Automate reconciliation", "Define data quality rules"],
+          "prerequisites": ["Working SQL knowledge"],
+          "modules": ["Data pipeline fundamentals", "SQL-based validation", "Reconciliation patterns", "Python and PySpark checks", "Great Expectations and dbt tests", "Migration validation"],
+          "exercises": ["Reconcile source and target account tables"],
+          "project": "Build an automated validation layer for a sample transaction pipeline.",
+          "outcomes": ["Participants can design data checks that detect silent defects"]
+        },
+        {
+          "slug": "python-for-qe",
+          "title": "Python for Quality Engineering",
+          "level": "Foundation",
+          "objectives": ["Write clean Python for automation", "Use pytest effectively", "Automate API and data checks"],
+          "prerequisites": ["Basic programming concepts"],
+          "modules": ["Python fundamentals", "pytest and fixtures", "Working with APIs", "Working with data", "Packaging and tooling"],
+          "exercises": ["Build a pytest suite for a REST API"],
+          "project": "Create a small utility library used by a test suite.",
+          "outcomes": ["Participants can contribute Python code to automation projects"]
+        },
+        {
+          "slug": "ai-assisted-qe",
+          "title": "AI-Assisted Quality Engineering",
+          "level": "Intermediate",
+          "objectives": ["Use AI assistants responsibly in test design and coding", "Review AI-generated tests critically"],
+          "prerequisites": ["Automation experience"],
+          "modules": ["Where AI helps and where it does not", "Prompting for test design", "Reviewing generated code", "Data privacy considerations"],
+          "exercises": ["Generate, review, and correct tests for a feature"],
+          "project": "Apply AI assistance to extend an existing suite with review checkpoints.",
+          "outcomes": ["Participants can use AI tools productively without lowering quality standards"]
+        },
+        {
+          "slug": "llm-testing-fundamentals",
+          "title": "LLM Testing Fundamentals",
+          "level": "Intermediate",
+          "objectives": ["Understand how LLM applications fail", "Build evaluation datasets", "Evaluate RAG pipelines"],
+          "prerequisites": ["Python basics"],
+          "modules": ["LLM application anatomy", "Evaluation metrics", "Golden datasets", "RAG retrieval and faithfulness", "Prompt regression", "Safety testing"],
+          "exercises": ["Evaluate a document Q&A assistant"],
+          "project": "Build an evaluation harness for a sample policy-document assistant.",
+          "outcomes": ["Participants can set up repeatable evaluations for LLM features"]
+        },
+        {
+          "slug": "agentic-ai-qe",
+          "title": "Agentic AI Quality Engineering",
+          "level": "Advanced",
+          "objectives": ["Understand agent architectures", "Verify tool calls and workflows", "Evaluate reliability across runs"],
+          "prerequisites": ["LLM Testing Fundamentals or equivalent"],
+          "modules": ["Agents, tools, and orchestration", "Trace-based testing", "Tool-call verification", "Guardrails and business rules", "Multi-agent interactions", "Reliability evaluation"],
+          "exercises": ["Write trace assertions for a support agent"],
+          "project": "Design a validation strategy for a multi-step service agent.",
+          "outcomes": ["Participants can plan and execute tests for agentic workflows"]
+        }
+      ]
+    },
+    {
+      "slug": "upskilling",
+      "index": "02",
+      "title": "Customized Team Upskilling",
+      "audience": "Teams that need training shaped around their own context.",
+      "alignment": ["Existing technology stacks", "Project requirements", "Engineering maturity", "Business domain", "Delivery objectives"],
+      "programs": []
+    },
+    {
+      "slug": "next-gen",
+      "index": "03",
+      "title": "Next-Generation Engineering Programs",
+      "audience": "Engineers preparing for emerging technology ecosystems.",
+      "topics": ["LLM application engineering concepts", "Agentic AI orchestration", "AI evaluation practices", "Modern data platforms", "Platform and developer experience engineering"],
+      "programs": []
+    },
+    {
+      "slug": "bfsi",
+      "index": "04",
+      "title": "BFSI-Focused Engineering Training",
+      "audience": "Teams delivering technology for banks, NBFCs, and insurers.",
+      "topics": ["Core banking and account lifecycles", "Payment rails and transaction states", "Policy administration and claims flows", "Financial reconciliation", "Regulatory workflow validation"],
+      "programs": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "test-pyramid-revisited",
+  "title": "The Test Pyramid, Revisited for Distributed Systems",
+  "excerpt": "Draft: how the classic pyramid changes when services, data, and AI components are involved.",
+  "type": "concept",
+  "category": "fundamentals",
+  "tags": ["fundamentals", "strategy"],
+  "difficulty": "Beginner",
+  "readingTime": 5,
+  "author": { "name": "A Square Quality Labs", "role": "Engineering Team" },
+  "publishedAt": "2027-01-15",
+  "status": "draft",
+  "seo": { "title": "The Test Pyramid Revisited", "description": "Draft article." },
+  "sections": [{ "id": "what", "title": "What is it?", "body": ["Draft content."] }],
+  "related": []
+}

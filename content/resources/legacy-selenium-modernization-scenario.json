@@ -1,0 +1,24 @@
+{
+  "slug": "legacy-selenium-modernization-scenario",
+  "title": "Modernizing a Legacy Selenium Suite at an Insurer",
+  "excerpt": "An illustrative scenario showing how a slow, flaky regression suite could be modernized incrementally.",
+  "type": "illustrative",
+  "category": "case-studies",
+  "tags": ["modernization", "selenium", "playwright", "insurance"],
+  "difficulty": "Intermediate",
+  "readingTime": 7,
+  "author": { "name": "A Square Quality Labs", "role": "Engineering Team" },
+  "publishedAt": "2026-09-30",
+  "status": "published",
+  "seo": { "title": "Illustrative Scenario: Legacy Automation Modernization", "description": "An illustrative scenario describing incremental modernization of a legacy Selenium regression suite." },
+  "sections": [
+    { "id": "context", "title": "Business Context", "body": ["A mid-sized general insurer releases its policy administration portal monthly. This scenario is illustrative and does not describe a specific client."] },
+    { "id": "challenge", "title": "Engineering Challenge", "body": ["The regression suite takes most of a day to run and fails intermittently, so releases depend on manual re-checks."] },
+    { "id": "limitations", "title": "Existing Limitations", "list": ["Hard-coded waits and shared test data", "UI tests covering logic better tested at API level", "No parallel execution"] },
+    { "id": "solution", "title": "Proposed Solution", "body": ["Migrate incrementally to a layered framework, moving business-rule checks to API tests and keeping a focused set of UI journeys."] },
+    { "id": "approach", "title": "Technical Approach", "list": ["Classify tests by value and flakiness", "Introduce Playwright for priority journeys", "Build API tests for premium calculation rules", "Isolate test data per run and parallelize"] },
+    { "id": "outcomes", "title": "Expected Outcomes", "body": ["Expected outcomes include shorter feedback cycles and fewer false failures. Actual results depend on application, team, and environment, so none are claimed here."] },
+    { "id": "lessons", "title": "Lessons Learned", "list": ["Delete low-value tests rather than migrating them", "Run old and new suites side by side until trust is established"] }
+  ],
+  "related": ["contract-testing-explained", "etl-data-reconciliation"]
+}
