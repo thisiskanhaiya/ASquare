@@ -9,10 +9,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-export const dynamic = "force-dynamic";
-
 export default function ContactPage() {
-  const configured = Boolean(process.env.CONTACT_WEBHOOK_URL);
+  const configured = Boolean(process.env.NEXT_PUBLIC_FORM_ENDPOINT);
   return (
     <section className="relative overflow-hidden">
       <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top_left,black,transparent_60%)]" aria-hidden />

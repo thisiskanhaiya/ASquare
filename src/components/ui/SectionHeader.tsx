@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Reveal } from "./Reveal";
 
 export function SectionHeader({
@@ -29,9 +30,9 @@ export function SectionHeader({
 
 export function ArrowLink({ href, children, className = "" }: { href: string; children: React.ReactNode; className?: string }) {
   return (
-    <a href={href} className={`focus-ring group inline-flex items-center gap-2 rounded text-sm font-medium ${className}`}>
+    <Link href={href} className={`focus-ring group inline-flex items-center gap-2 rounded text-sm font-medium ${className}`}>
       {children}
       <span aria-hidden className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-    </a>
+    </Link>
   );
 }

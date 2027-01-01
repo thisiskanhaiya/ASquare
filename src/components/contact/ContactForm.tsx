@@ -1,9 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { INQUIRY_TYPES, CONTACT_METHODS, validateInquiry, type InquiryErrors } from "@/lib/inquiry";
 import { SITE } from "@/lib/site";
+
+// Any JSON form endpoint (Formspree, Web3Forms, your own backend). Inlined at build time.
+const FORM_ENDPOINT = process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "";
 
 type Status = { kind: "idle" } | { kind: "submitting" } | { kind: "success" } | { kind: "integration" } | { kind: "error"; message: string };
 
@@ -26,16 +30,20 @@ export function ContactForm({ configured }: { configured: boolean }) {
     }
     setStatus({ kind: "submitting" });
     try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
-      const body = await res.json().catch(() => ({}));
+      if (!FORM_ENDPOINT) {
+        setStatus({ kind: "integration" });
+        return;
+      }
+      const { website: _hp, ...payload } = data;
+      if (_hp) return;
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ ...payload, source: "website" }),
+      });
       if (res.ok) {
         setStatus({ kind: "success" });
         form.reset();
-      } else if (body.error === "integration_required") {
-        setStatus({ kind: "integration" });
-      } else if (res.status === 400 && body.errors) {
-        setErrors(body.errors);
-        setStatus({ kind: "idle" });
       } else {
         setStatus({ kind: "error", message: "We couldn't send your message. Please try again or email us directly." });
       }
@@ -121,7 +129,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
       {status.kind === "error" && <p role="alert" className="mt-8 rounded-lg border border-rose-400/30 bg-rose-400/[0.06] px-4 py-3 text-sm text-rose-700">{status.message}</p>}
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-        <p className="text-xs text-slate-500">Fields marked * are required. See our <a href="/privacy" className="underline">Privacy Policy</a>.</p>
+        <p className="text-xs text-slate-500">Fields marked * are required. See our <Link href="/privacy" className="underline">Privacy Policy</Link>.</p>
         <button type="submit" disabled={status.kind === "submitting"} className="btn-primary disabled:opacity-60">
           {status.kind === "submitting" ? "Sending…" : "Start a Conversation"} <span aria-hidden>→</span>
         </button>

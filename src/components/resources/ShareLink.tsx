@@ -5,7 +5,7 @@ import { useState } from "react";
 export function ShareLink({ path, title }: { path: string; title: string }) {
   const [state, setState] = useState<"idle" | "copied" | "error">("idle");
   const share = async () => {
-    const url = window.location.origin + path;
+    const url = window.location.origin + (process.env.NEXT_PUBLIC_BASE_PATH ?? "") + path;
     try {
       if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
         await navigator.share({ title, url });
