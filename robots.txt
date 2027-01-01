@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://thisiskanhaiya.github.io/ASquare/sitemap.xml
